@@ -1,0 +1,1156 @@
+[
+    {
+        "id" : 1,
+        "image" : "https://imgd.aeplcdn.com/664x374/n/cw/ec/48034/2-series-gran-coupe-exterior-right-front-three-quarter-2.jpeg?q=80",
+        "brand" : "BMW",
+        "model" : "2 Series Gran Coupe",
+        "engine" : "1998 cc",
+        "mileage" :"14.82kmpl",
+        "transmissionType" :"8-speed Aisin automatic",
+        "horsepower" : "189.08bhp",     
+        "discription" :"It's good fun to drive, comes with a range of engines to suit most budgets and gets a relatively practical, well-built interior.",
+        "color" :"blue",
+        "fuel" : "petrol/diesel",
+        "price" : " ₹ 17.70Lakh"     
+
+    },
+    {
+        "id" : 2,
+        "image" : "https://www.bmw.in/content/dam/bmw/common/all-models/z-series/roadster/2022/highlights/bmw-z-series-z4-roadster-mc-exterior-design-hero-desktop.jpg.asset.1661435037776.jpg",
+        "brand" : "BMW",
+        "model" : " Z4 Roadster",
+        "engine" : "3.0 L6-C",
+        "mileage" :" 12.09 kmpl.",
+        "transmissionType" :"Manual Transmission ",
+        "horsepower" : "255bhp",     
+        "discription" :"he E89 was the first BMW automobile to be completely designed by two female designers — Juliane Blasi (exterior) and Nadya Arnaout (interior) — in 2006",
+        "color" :"voilet",
+        "fuel" : "diesel",
+        "price" : " ₹ 6.50Lakh"     
+
+    },
+    {
+        "id" : 3,
+        "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPYSoImzHPJMXhiKKCUNogE1tZCUG8FqpBrw&s",
+        "brand" : "BMW",
+        "model" : "x1",
+        "engine" : "1995 cc",
+        "mileage" :"20.37 kmpl",
+        "transmissionType" :"Manual Transmission",
+        "horsepower" : "134.1 - 147.51 bhp",     
+        "discription" :"The BMW X1 is a compact crossover SUV produced by the German automaker BMW since 2009. The first-generation X1 was based on the E90 3 Series and offered rear-wheel drive layout as standard. At its introduction in 2009, it was positioned as the smallest SUV in BMW line-up",
+        "color" :"blue",
+        "fuel" : "petrol",
+         "price" : " ₹ 28.10Lakh"    
+
+    },
+    {
+        "id" : 4,
+        "image" : "https://images.dealer.com/autodata/us/640/color/2024/USD40BMS282A0/300.jpg",
+        "brand" : "BMW",
+        "model" : "x2",
+        "engine" : "1995 cc",
+        "mileage" :"20.2 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "152 bhp",      
+        "discription" :"The BMW X2 is a subcompact luxury crossover SUV produced by BMW since 2017. It is marketed as a sports activity coupé (SAC), it is considered a sportier and less practical alternative to the X1, as is the case with other even-numbered X models with its respective counterparts.[",
+        "color" :"white",
+        "fuel" : "petrol",
+        "price" : "₹ 96.20 Lakh"
+
+    },
+    {
+        "id" : 5,
+        "image" : "https://cdn.bmwblog.com/wp-content/uploads/2022/09/BMW-X4-M-by-Manhart-19-scaled.jpg",
+        "brand" : "BMW",
+        "model" : "x4",
+        "engine" : "2993 cc",
+        "mileage" :"20 kmpl",
+        "transmissionType" :"Manual Transmission ",
+        "horsepower" : "355.37 bhp",      
+        "discription" :"The BMW X4 is a compact luxury crossover SUV manufactured by BMW since 2014. It is marketed as a sports activity coupé (SAC)",
+        "color" :"black",
+        "fuel" : "petrol",
+        "price" : " ₹ 96.20 Lakh"
+
+        
+
+    },
+    {
+        "id" : 6,
+        "image" : "https://jalopytalk.com/wp-content/uploads/2022/06/bmw-x5-06172022.jpg.webp",
+        "brand" : "BMW",
+        "model" : "x5",
+        "engine" : "2993 cc",
+        "mileage" :"20 kmpl",
+        "transmissionType" :"Manual/automatic ",
+        "horsepower" : "355.37 bhp",           
+        "discription" :"The BMW X5 is a mid-size luxury crossover SUV produced by BMW.[1] The X5 made its debut in 1999 as the E53 model. It was BMW's first SUV. At launch, it featured all-wheel drive and was available with either a manual or automatic gearbox. ",
+        "color" :"black",
+        "fuel" : "petrol",
+        "price" : " ₹ 96.20 Lakh"
+
+    },
+    {
+        "id" : 7,
+        "image" : "https://www.patentati.it/listini-auto/foto/bmw-x6-m-41554_suv-5-doors-bmw-x6-competition-front-view.jpg",
+        "brand" : "BMW",
+        "model" : "x6",
+        "engine" : "2998 cc",
+        "mileage" :"10.31 kmpl",
+        "transmissionType" :"8-speed Aisin automatic",
+        "horsepower" : "335.25 bhp",       
+        "discription" :"The BMW X6 is a mid-size luxury crossover SUV by German automaker BMW. The BMW X6 is the originator of the sports activity coupé (SAC), referencing its sloping rear roof design.",
+        "color" :"gray",
+        "fuel" : "petrol",
+        "price" : " ₹ 1.7 cr"
+
+    },
+    {
+        "id" : 8,
+        "image" :"https://imgd.aeplcdn.com/664x374/n/cw/ec/136217/x7-exterior-right-front-three-quarter-8.jpeg?isig=0&q=80",
+        "brand" : "BMW",
+        "model" : "x7",
+        "engine" : "2998 cc",
+        "mileage" :"14.31 kmpl",
+        "transmissionType" :"8-speed Aisin automatic",
+        "horsepower" : "375.48 bhp",      
+        "discription" :"The X7 was first announced by BMW in March 2014.[4] It was officially unveiled on October 17, 2018, with pre-orders being taken online. The X7 has been available at dealers since March 2019",
+        "color" :"black",
+        "fuel" : "petrol",
+        "price" : " ₹ 1.27 cr" 
+
+    },
+    {
+        "id" : 9,
+        "image" : "https://cdn.bmwblog.com/wp-content/uploads/2022/10/2023-bmw-m2-exterior-11.jpg",
+        "brand" : "BMW",
+        "model" : "M2",
+        "engine" : "2993 cc",
+        "mileage" :"10 km/l ",
+        "transmissionType" :"automatic",
+        "horsepower" : "453.26 bhp",       
+        "discription" :"The BMW M2 is a version of the BMW 2 Series automobile developed by BMW's motorsport division, BMW M GmbH. As the 2 Series replaced the 1 Series coupé and convertible models, the first-generation M2 was marketed as the most basic M model in the range.",
+        "color" :"black",
+        "fuel" : "petrol",
+        "price" : " Rs.99.90 Lakh "  
+
+    },
+    {
+        "id" : 10,
+        "image" : "https://i.redd.it/b1so8plcfto61.jpg",
+        "brand" : "BMW",
+        "model" : "M5",
+        "engine" : "4395 cc",
+        "mileage" :"9.12 kmpl",
+        "transmissionType" :"automatic",
+        "horsepower" : "616.87 bhp",   
+        "discription" :"The BMW M5 is a high-performance variant of the BMW 5 Series marketed under the BMW M sub-brand. It is considered an iconic vehicle in the sports sedan category.[1][2] The M5 has always been produced in the sedan (saloon) body style",
+        "color" :"black",
+        "fuel" : "petrol",
+        "price" : " ₹ 1.74 cr" 
+
+    },
+    {
+        "id" : 11,
+        "image" : "https://www.bmw.in/content/dam/bmw/marketIN/bmw_in/all-models/m-series/M8-competition/m8-competition-coupe-header.jpg",
+        "brand" : "BMW",
+        "model" : "M8",
+        "engine" : "4395 cc",
+        "mileage" :"8.7 kmpl",
+        "transmissionType" :"automatic",
+        "horsepower" : "616.87 bhp",      
+        "discription" :"The BMW m8 is the first generation of the BMW 8 Series. It is a grand tourer built by BMW from 1989 to 1999 as a 2-door coupé, powered by either a V8 or V12 engine. Whilst it did supplant the original E24 based 6 Series in 1990",
+        "color" :"green",
+        "fuel" : "petrol",
+        "price" : " ₹ 2.24 cr"  
+
+    },
+    {
+        "id" : 12,
+        "image" : "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/7-Series/10575/1689671971561/front-left-side-47.jpg",
+        "brand" : "BMW",
+        "model" : " 7 series",
+        "engine" : "2998 cc",
+        "mileage" :"12.61 kmpl",
+        "transmissionType" :"automatic",
+        "horsepower" : "375.48 bhp",      
+        "discription" :"The BMW 7 Series is a full-size luxury sedan manufactured and marketed by the German automaker BMW since 1977.[1] It is the successor to the BMW E3 sedan and is now in its seventh generation.",
+        "color" :"black",
+        "fuel" : "petrol/diesel",
+        "price" : " ₹ 1.84 cr"    
+
+    },
+    {
+        "id" : 13,
+        "image" : "https://img.gta5-mods.com/q95/images/2020-ferrari-sf90-stradale-add-on-lods-template/c5dd31-2.jpg",
+        "brand" : "Ferrari",
+        "model" : "SF90 Stradale",
+        "engine" : "3990 cc",
+        "mileage" :"18.61 kmpl",
+        "transmissionType" :"automatic",
+        "horsepower" : "986 hp",      
+        "discription" :"The SF90 Stradale is Ferrari's first plug-in hybrid supercar, marking a significant step toward a more sustainable future for high-performance vehicles. It features an advanced all-wheel-drive system, ensuring optimal traction and stability in various driving conditions.",
+        "color" :"red",
+        "fuel" : "petrol/diesel",
+        "price" : " ₹ 7.50cr"  
+
+    },
+    {
+        "id" : 14,
+        "image" : "https://hips.hearstapps.com/hmg-prod/images/mercedes-amg-c63-rendering-1652384556.jpg?crop=0.748xw:0.310xh;0.0969xw,0.585xh&resize=640:*",
+        "brand" : "Mercedes-Benz",
+        "model" : "Mercedes-Benz C-Class",
+        "engine" : " 1999 cc",
+        "mileage" :"20 kmpl",
+        "transmissionType" :"automatic",
+        "horsepower" : " 254.79 bhp",       
+        "discription" :"The Mercedes-Benz C-Class is a series of compact executive cars produced by Mercedes-Benz Group AG. Introduced in 1993 as a replacement for the 190 (W201) range, the C-Class was the smallest model in the marque's line-up until the W168 A-Class arrived in 1997",
+        "color" :"yellow",
+        "fuel" : "petrol/diesel",
+        "price" : " Rs.70.72 Lakh "  
+
+
+    },
+    {
+        "id" : 15,
+        "image" : "https://i.pinimg.com/originals/bb/21/ee/bb21eed3d92e4de2c47737ba95251ed8.jpg",
+        "brand" : "Mercedes-Benz",
+        "model" : "Mercedes-Benz E-Class",
+        "engine" : "2925 cc",
+        "mileage" :"15 kmpl",
+        "transmissionType" :"automatic",
+        "horsepower" : " 281.61 bhp",       
+        "discription" :"The Mercedes-Benz E-Class is a range of executive cars manufactured by German automaker Mercedes-Benz in various engine and body configurations. Produced since September 1953, the E-Class falls as a midrange in the Mercedes line-up, and has been marketed worldwide across five generations.",
+        "color" :"black",
+        "fuel" : "petrol/diesel",
+        "price" : " ₹ 80.2 lakh"   
+
+    },
+    {
+        "id" : 16,
+        "image" : "https://i.pinimg.com/originals/4f/58/7c/4f587cf27564017093d3a410055d8bec.jpg",
+        "brand" : "Mercedes-Benz",
+        "model" : "Mercedes-Benz GLE",
+        "engine" : "2989 cc",
+        "mileage" :"20 kmpl",
+        "transmissionType" :"automatic",
+        "horsepower" : "362 bhp",    
+        "discription" :"The Mercedes-Benz GLE, formerly Mercedes-Benz M-Class (designated with the ML nomenclature), is a mid-size luxury SUV produced by the German manufacturer Mercedes-Benz since 1997.",
+        "color" :"black",
+        "fuel" : "petrol",
+        "price" : " ₹ 1.2 cr"   
+
+    },
+    {
+        "id" : 17,
+        "image" : "https://static1.topspeedimages.com/wordpress/wp-content/uploads/2023/01/mercedes-g-wagen.jpg",
+        "brand" : "Mercedes-Benz",
+        "model" : "Mercedes-Benz G-class",
+        "engine" : "3982 cc",
+        "mileage" :"8.47 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "576.63 bhp",     
+        "discription" :"The Mercedes-Benz G-Class, colloquially known as the G-Wagen[3] (as an abbreviation of Geländewagen) is a four-wheel drive automobile manufactured by Magna Steyr (formerly Steyr-Daimler-Puch) in Austria and sold by Mercedes-Benz. ",
+        "color" :"black",
+        "fuel" : "petrol",
+        "price" : " ₹ 4 cr"   
+  
+
+    },
+    {
+        "id" : 18,
+        "image" : "https://hips.hearstapps.com/hmg-prod/images/2023-mercedes-benz-s580e-phev-105-653a8ae3e3eb2.jpg?crop=0.633xw:0.710xh;0.313xw,0.290xh&resize=768:*",
+        "brand" : "Mercedes-Benz",
+        "model" : "Mercedes-Benz S-class",
+        "engine" : "2999 cc",
+        "mileage" :"8.47 kmpl",
+        "transmissionType" :"6-Speed automatic Transmission ",
+        "horsepower" : "576.63 bhp",
+        "discription" :"The Mercedes-Benz S-Class, colloquially known as the G-Wagen[3] (as an abbreviation of Geländewagen) is a four-wheel drive automobile manufactured by Magna Steyr (formerly Steyr-Daimler-Puch) in Austria and sold by Mercedes-Benz.",
+        "color" :"navy blue",
+        "fuel" : "petrol",
+        "price" : " ₹ 1.77 cr"   
+    },
+    {
+        "id" : 19,
+        "image" : "https://motoroctane.com/wp-content/uploads/2020/11/idumban-11.jpg",
+        "brand" : "Ford",
+        "model" : "endeavour",
+        "engine" : "2998 cc",
+        "mileage" :"14 kmph",
+        "transmissionType" :"Manual Transmission ",
+        "horsepower" : "125 kw",      
+        "discription" :"The Ford Everest is a mid-size SUV produced by Ford Motor Company since 2003. Developed and destined mainly for the Asia-Pacific region with production centered in Thailand, the first-generation Everest is based on the Mazda-based Ford Ranger pickup truck, while the following generations are based on the globally-marketed T6 Ranger. Unlike the Ranger which was paralleled with the Mazda B series or BT-50 until 2020, the Everest has no Mazda equivalent, as it was seen as unfitting for the brand",
+        "color" :"black",
+        "fuel" : "diesel",
+        "price" : " ₹ 50 lakhs"   
+
+    },
+    {
+        "id" : 20,
+        "image" : "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ford/Mustang-2024/7939/1663750110692/front-left-side-47.jpg",
+        "brand" : "Ford",
+        "model" : "Mustang GT",
+        "engine" : "4999 cc",
+        "mileage" :"x",
+        "transmissionType" :"Manual Transmission ",
+        "horsepower" : "218 bph",   
+        "discription" :"The Ford Mustang is a series of American automobiles manufactured by Ford. In continuous production since 1964, the Mustang is currently the longest-produced Ford car nameplate. Currently in its seventh generation, it is the fifth-best selling Ford car nameplate. ",
+        "color" :"sky blue",
+        "fuel" : "petrol",
+        "price" : " ₹ 80 lakhs"   
+    },
+    {
+        "id" : 21,
+        "image" : "https://www.ford.com/is/image/content/dam/vdm_ford/live/en_us/ford/nameplate/explorer/2025/collections/dm/25_FRD_EPR_S5A7176_2g_V6.tif?croppathe=1_4x3&wid=900",
+        "brand" : "Ford",
+        "model" : "Explorer",
+        "engine" : "2998 cc",
+        "mileage" :"14 kmph",
+        "transmissionType" :"Manual Transmission ",
+        "horsepower" : "125 kw",        
+        "discription" :"The Ford Explorer is a range of SUVs manufactured by Ford Motor Company since the 1991 model year.",
+        "color" :"blue",
+        "fuel" : "diesel",
+        "price" : " ₹ 70 lakhs"   
+
+    },
+    {
+        "id" : 22,
+        "image" : "https://i.pinimg.com/736x/d3/7f/0f/d37f0f9e625387a9595108ccf75a9b27.jpg",
+        "brand" : "Ford",
+        "model" : "escape",
+        "engine" : "2998 cc",
+        "mileage" :"35 kmph",
+        "transmissionType" :"Manual Transmission ",
+        "horsepower" : "125 kw",   
+        "discription" :"The Ford Escape is a compact crossover SUV manufactured and marketed by Ford Motor Company since the 2001 model year. ",
+        "color" :"black",
+        "fuel" : "diesel",
+        "price" : " ₹ 30 lakhs"   
+
+    },
+    {
+        "id" : 23,
+        "image" : "https://www.procharger.com/wp/content/uploads/2022/11/2022-2021-1500-6.2-5.3-ProCharger_SUV.jpg",
+        "brand" : "Chevrolet",
+        "model" : "tahoe",
+        "engine" : "1498 cc",
+        "mileage" :"17.4 kmpl",
+        "transmissionType" :"Manual Transmission ",
+        "horsepower" : "270 kw",    
+        "discription" :"Louis Chevrolet (1878–1941), Arthur Chevrolet (1884–1946) and ousted General Motors founder William C. Durant (1861–1947) started the company on November 3, 1911[3] as the Chevrolet Motor Car Company",
+        "color" :"white",
+        "fuel" : "diesel",
+        "price" : " ₹ 50 lakhs"   
+
+    },
+    {
+        "id" : 24,
+        "image" : "https://cdn.motor1.com/images/mgl/1ZQwYp/s3/hennessey-chevrolet-camaro-zl1-exorcist-final-edition.jpg",
+        "brand" : "Chevrolet",
+        "model" : "Camaro",
+        "engine" : "1498 cc",
+        "mileage" :"17.4 kmpl",
+        "transmissionType" :"Manual Transmission ",
+        "horsepower" : "270 kw",    
+        "discription" :"Louis Chevrolet (1878–1941), Arthur Chevrolet (1884–1946) and ousted General Motors founder William C. Durant (1861–1947) started the company on November 3, 1911[3] as the Chevrolet Motor Car Company",
+        "color" :"black",
+        "fuel" : "diesel",
+        "price" : " ₹ 70 lakhs"   
+
+    },
+    {
+        "id" : 25,
+        "image" : "https://s2.dmcdn.net/v/Vcso_1bi1Fm0-LaO6/x1080",
+        "brand" : "Chevrolet",
+        "model" : "equinox ",
+        "engine" : "1498 cc",
+        "mileage" :"17.4 kmpl",
+        "transmissionType" :"Manual Transmission ",
+        "horsepower" : "270 kw",      
+        "discription" :"Louis Chevrolet (1878–1941), Arthur Chevrolet (1884–1946) and ousted General Motors founder William C. Durant (1861–1947) started the company on November 3, 1911[3] as the Chevrolet Motor Car Company",
+        "color" :"pale green",
+        "fuel" : "diesel",
+        "price" : " ₹ 30 lakhs"   
+    },
+    {
+        "id" : 26,
+        "image" : "https://vehicle-images.dealerinspire.com/96a6-210005785/1GCUYBEF2MZ181185/f25a4b50c182e6209ef8f86a4b511d95.jpg",
+        "brand" : "Chevrolet",
+        "model" : "Silverado",
+        "engine" : "1498 cc",
+        "mileage" :"17.4 kmpl",
+        "transmissionType" :"Manual Transmission ",
+        "horsepower" : "270 kw",      
+        "discription" :"Louis Chevrolet (1878–1941), Arthur Chevrolet (1884–1946) and ousted General Motors founder William C. Durant (1861–1947) started the company on November 3, 1911[3] as the Chevrolet Motor Car Company",
+        "color" :"black",
+        "fuel" : "petrol",
+        "price" : " ₹ 9 lakhs"       
+
+    },
+    {
+        "id" : 27,
+        "image" : "https://www.carscoops.com/wp-content/uploads/2021/07/Porsche-Manufaktur-911-GT3-3a-1024x555.jpg",
+        "brand" : "Porsche",
+        "model" : "porsche 911",
+        "engine" : "3996 cc",
+        "mileage" :"9.71 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "641 bhp",      
+        "discription" :"Dr. Ing. h.c. F. Porsche AG, usually shortened to Porsche  is a German automobile manufacturer specializing in luxury, high-performance sports cars, SUVs and sedans, headquartered in Stuttgart, Baden-Württemberg, Germany. ",
+        "color" :"black",
+        "fuel" : "diesel",
+        "price" : " ₹ 3.51 cr"   
+
+    },
+    {
+        "id" : 28,
+        "image" : "https://cdn.pixabay.com/photo/2018/04/22/18/13/porsche-cayman-gt4-3341858_1280.jpg",
+        "brand" : "Porsche",
+        "model" : "Porsche cayman ",
+        "engine" : "3996 cc",
+        "mileage" :"9.71 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "641 bhp",      
+        "discription" :"Dr. Ing. h.c. F. Porsche AG, usually shortened to Porsche  is a German automobile manufacturer specializing in luxury, high-performance sports cars, SUVs and sedans, headquartered in Stuttgart, Baden-Württemberg, Germany. ",
+        "color" :"black",
+        "fuel" : "diesel",
+        "price" : " ₹ 2.51 cr"   
+    },
+    {
+        "id" : 29,
+        "image" : "https://www.pcarmarket.com/static/media/uploads/galleries/photos/uploads/galleries/new-panamera/.thumbnails/DSC_3856_aNhvmwX.jpg/DSC_3856_aNhvmwX-tiny-2048x0-0.5x0.jpg",
+        "brand" : "Porsche",
+        "model" : "panamera ",
+        "engine" : "3996 cc",
+        "mileage" :"9.71 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "641 bhp",      
+        "discription" :"Dr. Ing. h.c. F. Porsche AG, usually shortened to Porsche  is a German automobile manufacturer specializing in luxury, high-performance sports cars, SUVs and sedans, headquartered in Stuttgart, Baden-Württemberg, Germany. ",
+        "color" :"black",
+        "fuel" : "diesel",
+        "price" : " ₹ 2.81 cr"   
+    },
+    {
+        "id" : 30,
+        "image" : "https://etimg.etb2bimg.com/photo/104037872.cms",
+        "brand" : "Porsche",
+        "model" : "rennsport",
+        "engine" : "3996 cc",
+        "mileage" :"9.71 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "641 bhp",      
+        "discription" :"Dr. Ing. h.c. F. Porsche AG, usually shortened to Porsche  is a German automobile manufacturer specializing in luxury, high-performance sports cars, SUVs and sedans, headquartered in Stuttgart, Baden-Württemberg, Germany. ",
+        "color" :"yellow",
+        "fuel" : "diesel",
+        "price" : " ₹ 3.51 cr"   
+
+    },
+    {
+        "id" : 31,
+        "image" : "https://wallpaper.forfun.com/fetch/5d/5d28671fb5482b86515ad1a71236a658.jpeg",
+        "brand" : "Range Rover ",
+        "model" : "Range Rover Vogue",
+        "engine" : "4395 cc",
+        "mileage" :"13.16 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "523 bhp",      
+        "discription" :"The Land Rover Range Rover, generally shortened to Range Rover, is a 4x4 luxury SUV produced by Land Rover, a marque and sub-brand of Jaguar Land Rover. The Range Rover line was launched in 1970 by British Leyland and is now in its fifth generation.",
+        "color" :"white",
+        "fuel" : "petrol",
+        "price" : " ₹ 2.7 cr"   
+    },
+    {
+        "id" : 32,
+        "image" : "https://cdni.autocarindia.com/Utils/ImageResizer.ashx?n=https://cdni.autocarindia.com/Galleries/20140109025256_Coupe%20Black%20front.jpg&w=772&h=511&q=75&c=1",
+        "brand" : "Range Rover",
+        "model" : "Range Rover sport",
+        "engine" : "4395 cc",
+        "mileage" :"13.16 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "523 bhp",      
+        "discription" :"The Land Rover Range Rover, generally shortened to Range Rover, is a 4x4 luxury SUV produced by Land Rover, a marque and sub-brand of Jaguar Land Rover. The Range Rover line was launched in 1970 by British Leyland and is now in its fifth generation.",
+        "color" :"black",
+        "fuel" : "petrol",
+        "price" : " ₹ 2.1 cr"   
+    },
+    {
+        "id" : 33,
+        "image" : "https://www.topgear.com/sites/default/files/images/news-article/2019/09/efb48b24f25ab7dd49b8d26ce16fa1e4/lumma_evoque-1226.jpg",
+        "brand" : "Range Rover",
+        "model" : "Range Rover evoque ",
+        "engine" : "4395 cc",
+        "mileage" :"13.16 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "523 bhp",      
+        "discription" :"The Land Rover Range Rover, generally shortened to Range Rover, is a 4x4 luxury SUV produced by Land Rover, a marque and sub-brand of Jaguar Land Rover. The Range Rover line was launched in 1970 by British Leyland and is now in its fifth generation.",
+        "color" :"black",
+        "fuel" : "petrol",
+        "price" : " ₹ 2.1 cr" 
+
+    },
+    {
+        "id" : 34,
+        "image" : "https://cdna.artstation.com/p/assets/images/images/014/065/482/large/mostafa-moazeni-asset.jpg?1542301003",
+        "brand" : "Range Rover",
+        "model" : "Range Rover Velar  ",
+        "engine" : "4395 cc",
+        "mileage" :"13.16 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "523 bhp",      
+        "discription" :"The Land Rover Range Rover, generally shortened to Range Rover, is a 4x4 luxury SUV produced by Land Rover, a marque and sub-brand of Jaguar Land Rover. The Range Rover line was launched in 1970 by British Leyland and is now in its fifth generation.",
+        "color" :"black",
+        "fuel" : "petrol",
+        "price" : " ₹ 2.1 cr"   
+
+    },
+    {
+        "id" : 35,
+        "image" : "https://wallpapercave.com/wp/wp6014820.jpg",
+        "brand" : "Range Rover",
+        "model" : "Range Rover Defender ",
+        "engine" : "4395 cc",
+        "mileage" :"13.16 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "523 bhp",      
+        "discription" :"The Land Rover Range Rover, generally shortened to Range Rover, is a 4x4 luxury SUV produced by Land Rover, a marque and sub-brand of Jaguar Land Rover. The Range Rover line was launched in 1970 by British Leyland and is now in its fifth generation.",
+        "color" :"silver",
+        "fuel" : "petrol",
+        "price" : " ₹ 2 cr"   
+
+
+    },
+    {
+        "id" : 36,
+        "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKwrskyIRMp0qYs9DCP90TbLn1KkBaKvGWZg&s",
+        "brand" : "Land Rover ",
+        "model" : "Land Rover Discovery ",
+        "engine" : "4395 cc",
+        "mileage" :"13.16 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "523 bhp",      
+        "discription" :"The Land Rover Range Rover, generally shortened to Range Rover, is a 4x4 luxury SUV produced by Land Rover, a marque and sub-brand of Jaguar Land Rover. The Range Rover line was launched in 1970 by British Leyland and is now in its fifth generation.",
+        "color" :"red",
+        "fuel" : "petrol",
+        "price" : " ₹ 2 cr"   
+  
+
+    },
+    {
+        "id" : 37,
+        "image" : "https://cdn.wallpapersafari.com/54/59/1gUjT0.jpg",
+        "brand" : "Land Rover ",
+        "model" : "Defender ",
+        "engine" : "4395 cc",
+        "mileage" :"13.16 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "523 bhp",      
+        "discription" :"The Land Rover Range Rover, generally shortened to Range Rover, is a 4x4 luxury SUV produced by Land Rover, a marque and sub-brand of Jaguar Land Rover. The Range Rover line was launched in 1970 by British Leyland and is now in its fifth generation.",
+        "color" :"red",
+        "fuel" : "petrol",
+        "price" : " ₹ 2 cr"    
+
+    },
+    {
+        "id" : 38,
+        "image" : "https://s1.cdn.autoevolution.com/images/news/bugatti-chiron-super-sport-tuner-car-rendered-looks-like-a-brute-138198-7.jpg",
+        "brand" : "Bugatti ",
+        "model" : "Bugatti Chiron",
+        "engine" : "3996 cc",
+        "mileage" :"9.71 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "641 bhp",        
+        "discription" :"Automobiles Ettore Bugatti was a German then French manufacturer of high-performance automobiles. The company was founded in 1909 in the then-German city of Molsheim, Alsace, by the Italian-born industrial designer Ettore Bugatti.",
+        "color" :"black",
+        "fuel" : "petrol",
+        "price" : " ₹ 20 cr"    
+
+    },
+    {
+        "id" : 39,
+        "image" : "https://i.ytimg.com/vi/CF-z_lSmqf4/hqdefault.jpg",
+        "brand" : "Bugatti",
+        "model" : "Bugatti Divo",
+        "engine" : "3996 cc",
+        "mileage" :"9.71 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "641 bhp",        
+        "discription" :"Automobiles Ettore Bugatti was a German then French manufacturer of high-performance automobiles. The company was founded in 1909 in the then-German city of Molsheim, Alsace, by the Italian-born industrial designer Ettore Bugatti.",
+        "color" :"blue",
+        "fuel" : "petrol",
+        "price" : " ₹ 41 cr"    
+
+    },
+    {
+        "id" : 40,
+        "image" : "https://img.freepik.com/premium-photo/bugatti-veyron-super-sport-world-s-fastest-production-car-show-driven_812426-42002.jpg",
+        "brand" : "Bugatti",
+        "model" : "Bugatti Veyron ",
+        "engine" : "3996 cc",
+        "mileage" :"9.71 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "641 bhp",        
+        "discription" :"Automobiles Ettore Bugatti was a German then French manufacturer of high-performance automobiles. The company was founded in 1909 in the then-German city of Molsheim, Alsace, by the Italian-born industrial designer Ettore Bugatti.",
+        "color" :"black",
+        "fuel" : "petrol",
+        "price" : " ₹ 11.36 cr"    
+
+
+    },
+    {
+        "id" : 41,
+        "image" : "https://w0.peakpx.com/wallpaper/837/137/HD-wallpaper-mclaren-720s-car-new-orange-sports-sunset-supercar.jpg",
+        "brand" : "McLaren ",
+        "model" : "McLaren 720S",
+        "engine" : "3994 cc",
+        "mileage" :"8.2 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "711 bhp",      
+        "discription" :"The McLaren 720S is a sports car designed and manufactured by British automobile manufacturer McLaren Automotive. It is the second all-new car in the McLaren Super Series, replacing the 650S beginning in May 2017.",
+        "color" :"yellow",
+        "fuel" : "petrol",
+        "price" : " ₹ 4.65 cr" 
+    },
+    {
+        "id" : 42,
+        "image" : "https://www.hdcarwallpapers.com/walls/mso_mclaren_570s_4k_4-HD.jpg",
+        "brand" : "McLaren",
+        "model" : "McLaren 570S",
+        "engine" : "3994 cc",
+        "mileage" :"8.2 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "711 bhp",      
+        "discription" :"The McLaren 720S is a sports car designed and manufactured by British automobile manufacturer McLaren Automotive. It is the second all-new car in the McLaren Super Series, replacing the 650S beginning in May 2017.",
+        "color" :"yellow",
+        "fuel" : "petrol",
+        "price" : " ₹ 3.25 cr" 
+
+    },
+    {
+        "id" : 43,
+        "image" :"https://mclaren.scene7.com/is/image/mclaren/P16FluxG34thFront_2?wid=1276&hei=718",
+        "brand" : "McLaren",
+        "model" : "McLaren Artura",
+        "engine" : "3994 cc",
+        "mileage" :"8.2 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "711 bhp",      
+        "discription" :"The McLaren 720S is a sports car designed and manufactured by British automobile manufacturer McLaren Automotive. It is the second all-new car in the McLaren Super Series, replacing the 650S beginning in May 2017.",
+        "color" :"pale green",
+        "fuel" : "petrol",
+        "price" : " ₹ 5.20 cr" 
+
+    },
+    {
+        "id" : 44,
+        "image" : "https://media.gq-magazine.co.uk/photos/6160308c158cad41ab95aabc/master/pass/081021_huracan_HP.jpg",
+        "brand" : "Lamborghini",
+        "model" : "Lamborghini Huracán",
+        "engine" : "5204 cc",
+        "mileage" :"7.25 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "723 bhp",      
+        "discription" :"Automobili Lamborghini S.p.A. (Italian: [autoˈmɔːbili lamborˈɡiːni]) is an Italian manufacturer of luxury sports cars and SUVs based in Sant'Agata Bolognese. The company is owned by the Volkswagen Group through its subsidiary Audi.",
+        "color" :"sky blue",
+        "fuel" : "petrol",
+        "price" : " ₹ 3.20 cr" 
+    },
+    {
+        "id" : 45,
+        "image" : "https://i.pinimg.com/originals/13/55/80/1355809036402d7156f5c0e77356b7da.jpg",
+        "brand" : "Lamborghini",
+        "model" : "Lamborghini Aventador",
+        "engine" : "5204 cc",
+        "mileage" :"7.25 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "723 bhp",      
+        "discription" :"Automobili Lamborghini S.p.A. (Italian: [autoˈmɔːbili lamborˈɡiːni]) is an Italian manufacturer of luxury sports cars and SUVs based in Sant'Agata Bolognese. The company is owned by the Volkswagen Group through its subsidiary Audi.",
+        "color" :"white",
+        "fuel" : "petrol",
+        "price" : " ₹ 5.60 cr" 
+
+    },
+    {
+        "id" : 46,
+        "image" : "https://w0.peakpx.com/wallpaper/708/839/HD-wallpaper-lamborghini-urus-fast-thumbnail.jpg",
+        "brand" : "Lamborghini",
+        "model" : "Lamborghini Aventador",
+        "engine" : "5204 cc",
+        "mileage" :"7.25 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "723 bhp",      
+        "discription" :"Automobili Lamborghini S.p.A. (Italian: [autoˈmɔːbili lamborˈɡiːni]) is an Italian manufacturer of luxury sports cars and SUVs based in Sant'Agata Bolognese. The company is owned by the Volkswagen Group through its subsidiary Audi.",
+        "color" :"black",
+        "fuel" : "petrol",
+        "price" : " ₹ 4.2 cr" 
+
+
+    },
+    {
+        "id" : 47,
+        "image" : "https://i.pinimg.com/736x/7b/68/fa/7b68face44099e8d3657e7c10013ecaf.jpg",
+        "brand" : "Toyota",
+        "model" : "Toyota Camry",
+        "engine" : "2487 cc",
+        "mileage" :"17.4 kmpl",
+        "transmissionType" :"Automatic",
+        "horsepower" : "175.67 bhp",      
+        "discription" :"The company was originally founded as a spinoff of Toyota Industries, a machine maker started by Sakichi Toyoda, Kiichiro's fatherx",
+        "color" :"red",
+        "fuel" : "petrol",
+        "price" : " ₹ 66.17 lakh" 
+    
+
+    },
+    {
+        "id" : 48,
+        "image" : "https://imgd.aeplcdn.com/1920x1080/n/cw/ec/192443/camry-exterior-right-front-three-quarter-14.jpeg?isig=0&q=80&q=80",
+        "brand" : "Toyota",
+        "model" : "Toyota Camry",
+        "engine" : "1798 cc",
+        "mileage" :"20.7 kmpl",
+        "transmissionType" :"Manual/automatic ",
+        "horsepower" : "175.67 bhp",      
+        "discription" :"The company was originally founded as a spinoff of Toyota Industries, a machine maker started by Sakichi Toyoda, Kiichiro's fatherx",
+        "color" :"red",
+        "fuel" : "petrol/diesel",
+        "price" : " ₹ 66.17 lakh"
+
+    },
+    {
+        "id" : 49,
+        "image" : "https://cars.usnews.com/static/images/Auto/custom/14114/2020_Toyota_Avalon_TRD_24.jpg",
+        "brand" : "Toyota",
+        "model" : "Toyota avalon ",
+        "engine" : "2487 cc",
+        "mileage" :"17.4 kmpl",
+        "transmissionType" :"Automatic",
+        "horsepower" : "175.67 bhp",      
+        "discription" :"The company was originally founded as a spinoff of Toyota Industries, a machine maker started by Sakichi Toyoda, Kiichiro's fatherx",
+        "color" :"red",
+        "fuel" : "petrol",
+        "price" : " ₹ 69.17 lakh" 
+
+    },
+    {
+        "id" : 50,
+        "image" : "https://www.topgear.com/sites/default/files/2023/05/343000794_779543660183819_276057105170521830_n.jpg",
+        "brand" : "Toyota",
+        "model" : "Toyota Camry",
+        "engine" : "2487 cc",
+        "mileage" :"18.2 kmpl",
+        "transmissionType" :"Automatic",
+        "horsepower" : "175.67 bhp",      
+        "discription" :"The company was originally founded as a spinoff of Toyota Industries, a machine maker started by Sakichi Toyoda, Kiichiro's fatherx",
+        "color" :"white",
+        "fuel" : "petrol",
+        "price" : " ₹ 64.17 lakh"  
+
+    },
+    {
+        "id" : 51,
+        "image" : "https://e1.pxfuel.com/desktop-wallpaper/670/963/desktop-wallpaper-toyota-highlander.jpg",
+        "brand" : "Toyota",
+        "model" : "Toyota Camry",
+        "engine" : "2487 cc",
+        "mileage" :"11.02",
+        "transmissionType" :"Automatic",
+        "horsepower" : "175.67 bhp",      
+        "discription" :"The company was originally founded as a spinoff of Toyota Industries, a machine maker started by Sakichi Toyoda, Kiichiro's fatherx",
+        "color" :"black",
+        "fuel" : "petrol/diesel",
+        "price" : " ₹ 77.17 lakh" 
+
+    },
+    {
+        "id" : 52,
+        "image" : "https://www.landcruiser-forum.com/attachments/364968098_658695552563611_4695343231894985868_n-jpg.128/",
+        "brand" : "Toyota",
+        "model" : "Toyota landcruiser",
+        "engine" : "2487 cc",
+        "mileage" :"10 kmpl",
+        "transmissionType" :"Automatic",
+        "horsepower" : "175.67 bhp",      
+        "discription" :"The company was originally founded as a spinoff of Toyota Industries, a machine maker started by Sakichi Toyoda, Kiichiro's fatherx",
+        "color" :"white",
+        "fuel" : "petrol",
+        "price" : " ₹ 2.1 cr"    
+
+    },
+    {
+        "id" : 53,
+        "image" : "https://s1.cdn.autoevolution.com/images/news/slammed-toyota-supra-looks-like-a-tesla-trd-mashup-137889_1.jpg",
+        "brand" : "Toyota",
+        "model" : "Toyota supra",
+        "engine" : "1998 cc",
+        "mileage" :"13.2 kmpl",
+        "transmissionType" :"Automatic",
+        "horsepower" : "175.67 bhp",      
+        "discription" :"The company was originally founded as a spinoff of Toyota Industries, a machine maker started by Sakichi Toyoda, Kiichiro's fatherx",
+        "color" :"pale green",
+        "fuel" : "petrol",
+        "price" : " ₹ 1.27 cr"  
+
+    },
+    {
+        "id" : 54,
+        "image" : "https://c4.wallpaperflare.com/wallpaper/24/625/266/2019-cars-4k-nissan-altima-wallpaper-preview.jpg",
+        "brand" : "Nissan",
+        "model" : "Nissan altima ",
+        "engine" : "4395 cc",
+        "mileage" :"13.16 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "523 bhp",        
+        "discription" :"he company sells its vehicles under the Nissan and Infiniti brands, and formerly the Datsun brand, with in-house performance tuning products (including cars) under the Nismo and Autech brands",
+        "color" :"brownred",
+        "fuel" : "petrol",
+        "price" : " ₹ 50.72 lakhs"    
+
+    },
+    {
+        "id" : 55,
+        "image" : "https://www-europe.nissan-cdn.net/content/dam/Nissan/nissan_middle_east/vehicles/maxima/2020/gallery/maxima-exterior-19tdipace217-d.jpg.ximg.l_full_m.smart.jpg",
+        "brand" : "Nissan",
+        "model" : "Nissan Maxima ",
+        "engine" : "4395 cc",
+        "mileage" :"13.16 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "523 bhp",        
+        "discription" :"he company sells its vehicles under the Nissan and Infiniti brands, and formerly the Datsun brand, with in-house performance tuning products (including cars) under the Nismo and Autech brands",
+        "color" :"CARNELIAN RED",
+        "fuel" : "petrol",
+        "price" : " ₹ 40.02 lakhs"  
+        
+   },
+    {
+        "id" : 56,
+        "image" : "https://wieck-nissanao-production.s3.amazonaws.com/photos/128fc4e6fdf217287e6764c07dd58c23b3ab46af/preview-928x522.jpg",
+        "brand" : "Nissan",
+        "model" : "Nissan Rogue ",
+        "engine" : "4395 cc",
+        "mileage" :"13.16 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "523 bhp",        
+        "discription" :"he company sells its vehicles under the Nissan and Infiniti brands, and formerly the Datsun brand, with in-house performance tuning products (including cars) under the Nismo and Autech brands",
+        "color" :"silver",
+        "fuel" : "petrol",
+        "price" : " ₹ 50.72 lakhs"    
+
+    },
+    {
+        "id" : 57,
+        "image" : "https://images.axios.com/IRRkMA11nuWmsbxw_ApR6zY8AjU=/2353x0:8145x5792/1920x1920/2021/09/16/1631803311953.jpg",
+        "brand" : "Nissan",
+        "model" : "Nissan Pathfinder",
+        "engine" : "4395 cc",
+        "mileage" :"16.16 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "523 bhp",        
+        "discription" :"he company sells its vehicles under the Nissan and Infiniti brands, and formerly the Datsun brand, with in-house performance tuning products (including cars) under the Nismo and Autech brands",
+        "color" :"red",
+        "fuel" : "petrol",
+        "price" : " ₹ 50.72 lakhs"    
+
+    },
+    {
+        "id" : 58,
+        "image" : "https://backiee.com/static/wallpapers/1000x563/282359.jpg",
+        "brand" : "Nissan",
+        "model" : "Nissan GT-R ",
+        "engine" : "4395 cc",
+        "mileage" :"16.16 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "523 bhp",        
+        "discription" :"he company sells its vehicles under the Nissan and Infiniti brands, and formerly the Datsun brand, with in-house performance tuning products (including cars) under the Nismo and Autech brands",
+        "color" :"orange",
+        "fuel" : "petrol",
+        "price" : " ₹ 50.72 lakhs"    
+
+    },
+    {
+        "id" : 59,
+        "image" : "https://cdni.autocarindia.com/ExtraImages/20200916105406_Nissan-Z_Proto_Concept-front.jpg",
+        "brand" : "Nissan",
+        "model" : "Nissan 370Z",
+        "engine" : "3696 cc",
+        "mileage" :"11,06 kmpl",
+        "transmissionType" :"Manual/automatic ",
+        "horsepower" : "328.5 bhp",     
+        "discription" :"he company sells its vehicles under the Nissan and Infiniti brands, and formerly the Datsun brand, with in-house performance tuning products (including cars) under the Nismo and Autech brands",
+        "color" :"pale yellow",
+        "fuel" : "petrol",
+        "price" : " ₹ 56.72 lakhs"   
+
+    },
+    {
+        "id" : 60,
+        "image" : "https://www.motorworldindia.com/wp-content/uploads/2020/08/MG-Gloster2_800x600-800x445.jpg",
+        "brand" : "Mahindra",
+        "model" : "Mahindra alturas g4 ",
+        "engine" : "2157 cc",
+        "mileage" :"12.02 kmpl",
+        "transmissionType" :"Automatic", 
+        "horsepower" : "227 bhp",       
+        "discription" :"Mahindra is an Indian automobile manufacturing company headquartered in Mumbai, Maharashtra. It was established in 1945 as Mahindra & Mohammed and later renamed Mahindra & Mahindra.",
+        "color" :"white",
+        "fuel" : "diesel",
+        "price" : " ₹ 27.70 Lakh"    
+
+    },
+    {
+        "id" : 61,
+        "image" : "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/XUV700/10789/1705388477954/front-left-side-47.jpg",
+        "brand" : "Mahindra",
+        "model" : "Mahindra XUV700 ",
+        "engine" : " 2184 cc",
+        "mileage" :"12.02 kmpl",
+        "transmissionType" :"Manual/automatic ", 
+        "horsepower" : "227 bhp",       
+        "discription" :"Mahindra is an Indian automobile manufacturing company headquartered in Mumbai, Maharashtra. It was established in 1945 as Mahindra & Mohammed and later renamed Mahindra & Mahindra.",
+        "color" :"white",
+        "fuel" : "petrol/diesel",
+        "price" : " ₹ 26.70 Lakh"
+
+    },
+    {
+        "id" : 62,
+        "image" : "https://c.ndtvimg.com/2021-11/76mgb0n8_thar-hammer-by-dc-design_120x90_25_November_21.png",
+        "brand" : "Mahindra",
+        "model" : "Mahindra Thar",
+        "engine" : "2157 cc",
+        "mileage" :"12.02 kmpl",
+        "transmissionType" :"Manual/automatic ", 
+        "horsepower" : "227 bhp",       
+        "discription" :"Mahindra is an Indian automobile manufacturing company headquartered in Mumbai, Maharashtra. It was established in 1945 as Mahindra & Mohammed and later renamed Mahindra & Mahindra.",
+        "color" :"black",
+        "fuel" : "petrol/diesel",
+        "price" : " ₹ 17.70Lakh"
+
+    },
+    {
+        "id" : 63,
+        "image" : "https://nextgen-images.cdn.dealersolutions.com.au/modular.multisite.dealer.solutions/wp-content/uploads/sites/2286/2023/11/09083830/081123-Blog-Image.png?",
+        "brand" : "Mahindra",
+        "model" : "Mahindra Scorpio ",
+        "engine" : "2157 cc",
+        "mileage" :"12.02 kmpl",
+        "transmissionType" :"Manual/automatic ", 
+        "horsepower" : "227 bhp",       
+        "discription" :"Mahindra is an Indian automobile manufacturing company headquartered in Mumbai, Maharashtra. It was established in 1945 as Mahindra & Mohammed and later renamed Mahindra & Mahindra.",
+        "color" :"Stealth Black",
+        "fuel" : "petrol/diesel",
+        "price" : " ₹ 17.70Lakh"
+    },
+    {
+        "id" : 64,
+        "image" : "https://stimg.cardekho.com/images/carexteriorimages/630x420/Tata/Safari/11265/1697533880503/front-left-side-47.jpg?imwidth=420&impolicy=resize",
+        "brand" : "Tata",
+        "model" : "Tata Safari",
+        "engine" : "1956 cc",
+        "mileage" :"16.3 kmpl",
+        "transmissionType" :"Manual/automatic ",
+        "horsepower" : "287 bhp",      
+        "discription" :"The Tata Group is a group of companies headquartered in Mumbai, India.[4][5] Established in 1868, it is India's largest conglomerate, with products and services in over 150 countries, and operations in 100 countries",
+        "color" :"Cosmic Gold",
+        "fuel" : "diesel",
+        "price" : " ₹ 17.70Lakh"    
+
+    },
+    {
+        "id" : 65,
+        "image" : "https://imgd-ct.aeplcdn.com/664x415/n/zgaerbb_1693951.jpg?q=80",
+        "brand" : "Tata",
+        "model" : "Tata harrier",
+        "engine" : "1956 cc",
+        "mileage" :"16.8 kmpl",
+        "transmissionType" :"Manual/automatic ",
+        "horsepower" : "287 bhp",      
+        "discription" :"The Tata Group is a group of companies headquartered in Mumbai, India.[4][5] Established in 1868, it is India's largest conglomerate, with products and services in over 150 countries, and operations in 100 countries",
+        "color" :"black",
+        "fuel" : "diesel",
+        "price" : " ₹ 15.07Lakh"   
+
+    },
+    {
+        "id" : 66,
+        "image" : "https://cdn.motor1.com/images/mgl/88Gv2/s1/2021-dodge-charger-hellcat-redeye-exterior-review.webp",
+        "brand" : "Dodge ",
+        "model" : "Dodge Charger",
+        "engine" : "V6 engine",
+        "mileage" :"17 kmpl",
+        "transmissionType" :"Manual/automatic ",
+        "horsepower" : "284 bhp",      
+        "discription" :"Dodge is an American brand of automobiles and a division of Stellantis North America, based in Auburn Hills, Michigan. Dodge vehicles have historically included performance cars, and for much of its existence Dodge was Chrysler's mid-priced brand above Plymouth.",
+        "color" :"petel silver",
+        "fuel" : "diesel",
+        "price" : " ₹ 1.2 cr"     
+
+    },
+    {
+        "id" : 67,
+        "image" : "https://www.dodge.com/content/dam/fca-brands/na/dodge/en_us/2023/challenger/vlp/desktop/MY23Challenger_VLP_Desktop_Exterior3.jpg",
+        "brand" : "Dodge ",
+        "model" : "Dodge challanger",
+        "engine" : "V6 engine",
+        "mileage" :"15.7 kmpl",
+        "transmissionType" :"Manual/automatic ",
+        "horsepower" : "284 bhp",      
+        "discription" :"Dodge is an American brand of automobiles and a division of Stellantis North America, based in Auburn Hills, Michigan. Dodge vehicles have historically included performance cars, and for much of its existence Dodge was Chrysler's mid-priced brand above Plymouth.",
+        "color" :"Stealth Black",
+        "fuel" : "diesel",
+        "price" : " ₹ 1.65 cr"        
+
+    },
+    {
+        "id" : 68,
+        "image" : "https://www.freep.com/gcdn/-mm-/514922ee78c25e2bb90a92cf29ab3e31e5542750/c=0-153-3000-1848/local/-/media/2018/07/12/DetroitFreeP/DetroitFreePress/636669907495989506-2019-dodge-durango-gtof84f1sei2u28m2bae1k1u5p4e.jpg?",
+        "brand" : "Dodge ",
+        "model" : "Dodge Durango",
+        "engine" : "V6 engine",
+        "mileage" :"13.7 kmpl",
+        "transmissionType" :"Manual/automatic ",
+        "horsepower" : "284 bhp",      
+        "discription" :"Dodge is an American brand of automobiles and a division of Stellantis North America, based in Auburn Hills, Michigan. Dodge vehicles have historically included performance cars, and for much of its existence Dodge was Chrysler's mid-priced brand above Plymouth.",
+        "color" :"Stealth Black",
+        "fuel" : "diesel",
+        "price" : " ₹ 1.87 cr" 
+
+    },
+    {
+        "id" : 69,
+        "image" : "https://www.topgear.com/sites/default/files/2023/02/2017-Dodge-Viper-ACR-VoooDoo-II-Edition1334280_.jpg",
+        "brand" : "Dodge ",
+        "model" : "Dodge viper",
+        "engine" : "V6 engine",
+        "mileage" :"9.7 kmpl",
+        "transmissionType" :"Manual/automatic ",
+        "horsepower" : "284 bhp",      
+        "discription" :"Dodge is an American brand of automobiles and a division of Stellantis North America, based in Auburn Hills, Michigan. Dodge vehicles have historically included performance cars, and for much of its existence Dodge was Chrysler's mid-priced brand above Plymouth.",
+        "color" :"Stealth Black",
+        "fuel" : "diesel",
+        "price" : " ₹ 3.47 cr"    
+
+    },
+    {
+        "id" : 70,
+        "image" : "https://cdn11.bigcommerce.com/s-rnmf5r1skr/images/stencil/1000x649/VehicleGuideImages/1974DodgeDartClassicCar.jpg",
+        "brand" : "Dodge ",
+        "model" : "Dodge Dart",
+        "engine" : "V6 engine",
+        "mileage" :"9.7 kmpl",
+        "transmissionType" :"Manual/automatic ",
+        "horsepower" : "284 bhp",      
+        "discription" :"Dodge is an American brand of automobiles and a division of Stellantis North America, based in Auburn Hills, Michigan. Dodge vehicles have historically included performance cars, and for much of its existence Dodge was Chrysler's mid-priced brand above Plymouth.",
+        "color" :"Stealth Black",
+        "fuel" : "diesel",
+        "price" : " ₹ 3.47 cr" 
+    },
+    {
+        "id" : 71,
+        "image" :"https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Dodge_Dart_2.0_Rallye_2014_%2814217526095%29.jpg/960px-Dodge_Dart_2.0_Rallye_2014_%2814217526095%29.jpg",
+        "brand" : "Dodge ",
+        "model" : "Dodge Dart",
+        "engine" : "V6 engine",
+        "mileage" :"9.7 kmpl",
+        "transmissionType" :"Manual/automatic ",
+        "horsepower" : "284 bhp",      
+        "discription" :"Dodge is an American brand of automobiles and a division of Stellantis North America, based in Auburn Hills, Michigan. Dodge vehicles have historically included performance cars, and for much of its existence Dodge was Chrysler's mid-priced brand above Plymouth.",
+        "color" :"Stealth Black",
+        "fuel" : "diesel",
+        "price" : " ₹ 57.46 lakhs"  
+
+    },
+    {
+        "id" : 72,
+        "image" : "https://www.livemint.com/lm-img/img/2023/03/26/1600x900/2-0-1412968002-Toyota-Fortuner2-0_1679755299241_1679801994107_1679801994107.jpg",
+        "brand" : "Toyota",
+        "model" : "Toyota fortuner",
+        "engine" : "3487 cc v6 ",
+        "mileage" :"10 kmpl",
+        "transmissionType" :"Automatic",
+        "horsepower" : "175.67 bhp",      
+        "discription" :"The company was originally founded as a spinoff of Toyota Industries, a machine maker started by Sakichi Toyoda, Kiichiro's fatherx",
+        "color" :"Stealth Black",
+        "fuel" : "petrol/diesel",
+        "price" : " ₹ 2.1 cr"    
+
+    },
+    {
+        "id" : 73,
+        "image" : "https://static.toiimg.com/thumb/msid-60225069,width-1280,height-720,resizemode-4/60225069.jpg",
+        "brand" : "Jaguar",
+        "model" : "Jaguar XE",
+        "engine" : "v8 dual",
+        "mileage" :"9.4 kmpl",
+        "transmissionType" :"Automatic",
+        "horsepower" : "243 bph",      
+        "discription" :"x",
+        "color" :"CARNELIAN RED",
+        "fuel" : "diesel",
+        "price" : " ₹ 2.1 cr"    
+
+    },
+    {
+        "id" : 74,
+        "image" : "https://cdni.autocarindia.com/ExtraImages/20210610012047_Jaguar_F_Pace_2021_1.jpg",
+        "brand" : "Jaguar",
+        "model" : "Jaguar F-pace",
+        "engine" : "v10 dual",
+        "mileage" :"9.4 kmpl",
+        "transmissionType" :"Automatic",
+        "horsepower" : "243 bph",      
+        "discription" :"x",
+        "color" :"CARNELIAN RED",
+        "fuel" : "diesel",
+        "price" : " ₹ 2.1 cr" 
+
+    },
+    {
+        "id" : 75,
+        "image" : "https://www.usnews.com/object/image/0000018f-633c-d3aa-ad8f-efbea2c30000/jaguar-f-pace-23my-400-sport-exterior-front-3-quarter-120422.jpg?update-time=1715356868834&size=responsiveGallery",
+        "brand" : "Jaguar",
+        "model" : "Jaguar I-pace",
+        "engine" : "v12 dual",
+        "mileage" :"9.4 kmpl",
+        "transmissionType" :"Automatic",
+        "horsepower" : "243 bph",      
+        "discription" :"x",
+        "color" :"CARNELIAN RED",
+        "fuel" : "diesel",
+        "price" : " ₹ 2.1 cr"     
+
+    },
+    {
+        "id" : 76,
+        "image" : "https://i.ytimg.com/vi/cMJrhf-cj7A/maxresdefault.jpg",
+        "brand" : "barbus ",
+        "model" : "barbus rocket 900",
+        "engine" : "v8 dual",
+        "mileage" :"9.87 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "269 bhp",       
+        "discription" :"Brabus GmbH is a German high-performance automotive aftermarket tuning company founded in 1977 in Bottrop",
+        "color" :"black",
+        "fuel" : "diesel",
+        "price" : " ₹ 6.87 cr"    
+
+    },
+    {
+        "id" : 77,
+        "image" : "https://cdn.motor1.com/images/mgl/A8QMP/s1/mercedes-amg-g-class-with-v12-engine-from-brabus.webp",
+        "brand" : "barbus ",
+        "model" : "barbus G v12",
+        "engine" : "v12 dual",
+        "mileage" :"9.87 kmpl",
+        "transmissionType" :"automatic Transmission ",
+        "horsepower" : "269 bhp",       
+        "discription" :"Brabus GmbH is a German high-performance automotive aftermarket tuning company founded in 1977 in Bottrop",
+        "color" :"Stealth Black",
+        "fuel" : "diesel",
+        "price" : " ₹ 5.10 cr" 
+
+    }
+    
+]
